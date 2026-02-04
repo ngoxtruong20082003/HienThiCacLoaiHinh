@@ -1,0 +1,14 @@
+D:\Tear-learning-game\CodeGym\VongLap\HienThiCacLoaiHinh\bin\Debug\net10.0\HienThiCacLoaiHinh.exe
+D:\Tear-learning-game\CodeGym\VongLap\HienThiCacLoaiHinh\bin\Debug\net10.0\HienThiCacLoaiHinh.deps.json
+D:\Tear-learning-game\CodeGym\VongLap\HienThiCacLoaiHinh\bin\Debug\net10.0\HienThiCacLoaiHinh.runtimeconfig.json
+D:\Tear-learning-game\CodeGym\VongLap\HienThiCacLoaiHinh\bin\Debug\net10.0\HienThiCacLoaiHinh.dll
+D:\Tear-learning-game\CodeGym\VongLap\HienThiCacLoaiHinh\bin\Debug\net10.0\HienThiCacLoaiHinh.pdb
+D:\Tear-learning-game\CodeGym\VongLap\HienThiCacLoaiHinh\obj\Debug\net10.0\HienThiCacLoaiHinh.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tear-learning-game\CodeGym\VongLap\HienThiCacLoaiHinh\obj\Debug\net10.0\HienThiCacLoaiHinh.AssemblyInfoInputs.cache
+D:\Tear-learning-game\CodeGym\VongLap\HienThiCacLoaiHinh\obj\Debug\net10.0\HienThiCacLoaiHinh.AssemblyInfo.cs
+D:\Tear-learning-game\CodeGym\VongLap\HienThiCacLoaiHinh\obj\Debug\net10.0\HienThiCacLoaiHinh.csproj.CoreCompileInputs.cache
+D:\Tear-learning-game\CodeGym\VongLap\HienThiCacLoaiHinh\obj\Debug\net10.0\HienThiCacLoaiHinh.dll
+D:\Tear-learning-game\CodeGym\VongLap\HienThiCacLoaiHinh\obj\Debug\net10.0\refint\HienThiCacLoaiHinh.dll
+D:\Tear-learning-game\CodeGym\VongLap\HienThiCacLoaiHinh\obj\Debug\net10.0\HienThiCacLoaiHinh.pdb
+D:\Tear-learning-game\CodeGym\VongLap\HienThiCacLoaiHinh\obj\Debug\net10.0\HienThiCacLoaiHinh.genruntimeconfig.cache
+D:\Tear-learning-game\CodeGym\VongLap\HienThiCacLoaiHinh\obj\Debug\net10.0\ref\HienThiCacLoaiHinh.dll
